@@ -3846,9 +3846,9 @@ Cell[BoxData[
          RowBox[{
           RowBox[{"(", 
            RowBox[{
-            RowBox[{"C", "/", 
-             RowBox[{"d", "^", "2"}]}], "+", 
-            RowBox[{
+            RowBox[{RowBox[{"-","C"}],"/", 
+ RowBox[{"d", "^", "2"}]}], "+", 
+           RowBox[{
              RowBox[{"C", "/", 
               RowBox[{"d", "^", "2"}]}], "*", 
              RowBox[{"x", "^", "2"}]}]}], ")"}], "^", "q"}], "*", 

@@ -24031,9 +24031,9 @@ Cell[BoxData[
     RowBox[{"FreeQ", "[", 
      RowBox[{
       RowBox[{"{", 
-       RowBox[{"a", ",", "b", ",", "c", ",", "d", ",", "e"}], "}"}], ",", 
-      "x"}], "]"}], " ", "&&", " ", 
-    RowBox[{"EqQ", "[", 
+       RowBox[{"a", ",", "b", ",", "c", ",", "d", ",", "e",",","p"}], "}"}], ",", 
+ "x"}], "]"}], " ", "&&", " ", 
+ RowBox[{"EqQ", "[", 
      RowBox[{
       RowBox[{
        RowBox[{
@@ -24130,9 +24130,9 @@ Cell[BoxData[
     RowBox[{"FreeQ", "[", 
      RowBox[{
       RowBox[{"{", 
-       RowBox[{"a", ",", "b", ",", "c", ",", "d", ",", "e"}], "}"}], ",", 
-      "x"}], "]"}], " ", "&&", " ", 
-    RowBox[{"EqQ", "[", 
+       RowBox[{"a", ",", "b", ",", "c", ",", "d", ",", "e",",","p"}], "}"}], ",", 
+ "x"}], "]"}], " ", "&&", " ", 
+ RowBox[{"EqQ", "[", 
      RowBox[{
       RowBox[{
        RowBox[{
