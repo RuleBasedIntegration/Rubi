@@ -431,7 +431,7 @@ FreeQ[{a,b,c,d,e,m,n,p},x] && IntegerQ[Simplify[(m+1)/n]]
 
 (* ::Code:: *)
 Int[(f_*x_)^m_*(e_.*(a_.+b_.*x_^n_.)/(c_+d_.*x_^n_.))^p_,x_Symbol] :=
-  Simp[(c*x)^m/x^m] \[Star] Int[x^m*(e*(a+b*x^n)/(c+d*x^n))^p,x] /;
+  Simp[(f*x)^m/x^m] \[Star] Int[x^m*(e*(a+b*x^n)/(c+d*x^n))^p,x] /;
 FreeQ[{a,b,c,d,e,f,m,n,p},x] && IntegerQ[Simplify[(m+1)/n]]
 
 
