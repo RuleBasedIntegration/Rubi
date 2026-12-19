@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       145,          7]
-NotebookDataLength[   2663166,      55509]
-NotebookOptionsPosition[   2608698,      54296]
-NotebookOutlinePosition[   2610398,      54349]
-CellTagsIndexPosition[   2610355,      54346]
+NotebookDataLength[   2663176,      55506]
+NotebookOptionsPosition[   2608708,      54293]
+NotebookOutlinePosition[   2610408,      54346]
+CellTagsIndexPosition[   2610365,      54343]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -49522,8 +49522,7 @@ Cell[BoxData[
       RowBox[{"1", "/", "3"}]]}]], 
    RowBox[{"\[DifferentialD]", 
     RowBox[{"x", "  ", "\[LongRightArrow]", "  ", 
-     SuperscriptBox["a", 
-      RowBox[{"1", "/", "3"}]]}]}], " ", 
+     SuperscriptBox["a", RowBox[{RowBox[{"-", "1"}], "/", "3"}]]}]}], " ", 
    RowBox[{"\[Integral]", 
     RowBox[{
      FractionBox["1", 
@@ -49626,9 +49625,7 @@ Cell[BoxData[
    "]"}], " ", ":=", "\n", "  ", 
   RowBox[{
    RowBox[{
-    RowBox[{"a", "^", 
-     RowBox[{"(", 
-      RowBox[{"1", "/", "3"}], ")"}]}], "*", 
+    RowBox[{"a", "^", RowBox[{"(", RowBox[{RowBox[{"-", "1"}], "/", "3"}], ")"}]}], "*", 
     RowBox[{"Int", "[", 
      RowBox[{
       RowBox[{"1", "/", 

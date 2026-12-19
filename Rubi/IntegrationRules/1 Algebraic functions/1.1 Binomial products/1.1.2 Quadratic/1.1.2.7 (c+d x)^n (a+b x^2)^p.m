@@ -372,7 +372,7 @@ FreeQ[{a,b,c,d},x] && EqQ[b*c^2-3*a*d^2,0]
 
 (* ::Code:: *)
 Int[1/((c_+d_.*x_)*(a_+b_.*x_^2)^(1/3)),x_Symbol] :=
-  a^(1/3) \[Star] Int[1/((c+d*x)*(1-3*d*x/c)^(1/3)*(1+3*d*x/c)^(1/3)),x] /;
+  a^(-1/3) \[Star] Int[1/((c+d*x)*(1-3*d*x/c)^(1/3)*(1+3*d*x/c)^(1/3)),x] /;
 FreeQ[{a,b,c,d},x] && EqQ[b*c^2+9*a*d^2,0] && GtQ[a,0]
 
 
