@@ -3685,8 +3685,8 @@ Cell[BoxData[
     "x_Symbol"}], "]"}], " ", ":=", "\n", "  ", 
   RowBox[{
    RowBox[{
-    RowBox[{
-     RowBox[{"-", "1"}], "/", "c"}], "*", 
+    RowBox[{"1",
+                     "/", "c"}], "*", 
     RowBox[{"Log", "[", 
      RowBox[{"ArcCoth", "[", 
       RowBox[{"c", "*", 
@@ -4013,17 +4013,17 @@ Cell[BoxData[
   ":=", "\n", "  ", 
   RowBox[{
    RowBox[{
-    RowBox[{"-", 
-     RowBox[{
-      RowBox[{"ArcCoth", "[", 
-       RowBox[{"c", "*", 
-        RowBox[{"x", "/", 
-         RowBox[{"Sqrt", "[", 
-          RowBox[{"a", "+", 
-           RowBox[{"b", "*", 
-            RowBox[{"x", "^", "2"}]}]}], "]"}]}]}], "]"}], "^", 
-      RowBox[{"(", 
-       RowBox[{"m", "+", "1"}], ")"}]}]}], "/", 
+    RowBox[{RowBox[{"ArcCoth",
+"[", RowBox[{"c",
+"*", RowBox[{"x",
+"/", RowBox[{"Sqrt",
+"[", RowBox[{"a",
+"+", RowBox[{"b", "*",
+RowBox[{"x", "^",
+"2"}]}]}], "]"}]}]}],
+"]"}], "^",
+RowBox[{"(", RowBox[{"m",
+                                                                                                          "+", "1"}], ")"}]}], "/", 
     RowBox[{"(", 
      RowBox[{"c", "*", 
       RowBox[{"(", 
