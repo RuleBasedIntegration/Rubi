@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       145,          7]
-NotebookDataLength[   2373666,      49726]
-NotebookOptionsPosition[   2322083,      48557]
-NotebookOutlinePosition[   2323767,      48610]
-CellTagsIndexPosition[   2323724,      48607]
+NotebookDataLength[   2373643,      49720]
+NotebookOptionsPosition[   2322060,      48551]
+NotebookOutlinePosition[   2323744,      48604]
+CellTagsIndexPosition[   2323701,      48601]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -39418,10 +39418,7 @@ Cell[BoxData[
        RowBox[{"d_", "+", 
         RowBox[{"e_.", "*", 
          RowBox[{"x_", "^", "2"}]}]}], ")"}]}]}], ",", "x_Symbol"}], "]"}], 
-  " ", ":=", "\n", "  ", 
-  RowBox[{
-   RowBox[{
-    RowBox[{
+  " ", ":=", "\n", "  ", RowBox[{RowBox[{RowBox[{"-", 
      RowBox[{
       RowBox[{"(", 
        RowBox[{"a", "+", 
@@ -39437,10 +39434,7 @@ Cell[BoxData[
       RowBox[{"(", 
        RowBox[{"b", "*", "c", "*", "d", "*", 
         RowBox[{"(", 
-         RowBox[{"p", "+", "1"}], ")"}]}], ")"}]}]}], " ", "-", " ", "\n", 
-    "  ", 
-    RowBox[{
-     RowBox[{"g", "/", 
+         RowBox[{"p", "+", "1"}], ")"}]}], ")"}]}]}], " ", "+", " ", "\n", "  ", RowBox[{RowBox[{"g", "/", 
       RowBox[{"(", 
        RowBox[{"b", "*", "c", "*", "d", "*", 
         RowBox[{"(", 
