@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       145,          7]
-NotebookDataLength[   2192090,      44101]
-NotebookOptionsPosition[   2147225,      43019]
-NotebookOutlinePosition[   2148896,      43072]
-CellTagsIndexPosition[   2148853,      43069]
+NotebookDataLength[   2192106,      44099]
+NotebookOptionsPosition[   2147241,      43017]
+NotebookOutlinePosition[   2148912,      43070]
+CellTagsIndexPosition[   2148869,      43067]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -20715,8 +20715,7 @@ Cell[BoxData[
        RowBox[{"E", "^", 
         RowBox[{"(", 
          RowBox[{"n", "*", 
-          RowBox[{"ArcTanh", "[", 
-           RowBox[{"a", "*", "x"}], "]"}]}], ")"}]}]}], ",", "x"}], "]"}]}], 
+          RowBox[{"ArcTanh", "[", RowBox[{"a", "+", RowBox[{"b", "*", "x"}]}], "]"}]}], ")"}]}]}], ",", "x"}], "]"}]}], 
    " ", "/;", "\n", 
    RowBox[{
     RowBox[{"FreeQ", "[", 
@@ -42699,8 +42698,7 @@ Cell[BoxData[
        RowBox[{"E", "^", 
         RowBox[{"(", 
          RowBox[{"n", "*", 
-          RowBox[{"ArcCoth", "[", 
-           RowBox[{"a", "*", "x"}], "]"}]}], ")"}]}]}], ",", "x"}], "]"}]}], 
+          RowBox[{"ArcCoth", "[", RowBox[{"a", "+", RowBox[{"b", "*", "x"}]}], "]"}]}], ")"}]}]}], ",", "x"}], "]"}]}], 
    " ", "/;", "\n", 
    RowBox[{
     RowBox[{"FreeQ", "[", 
