@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       145,          7]
-NotebookDataLength[    491270,      10422]
-NotebookOptionsPosition[    481324,      10167]
-NotebookOutlinePosition[    483082,      10221]
-CellTagsIndexPosition[    483039,      10218]
+NotebookDataLength[    491352,      10421]
+NotebookOptionsPosition[    481406,      10166]
+NotebookOutlinePosition[    483164,      10220]
+CellTagsIndexPosition[    483121,      10217]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -2782,8 +2782,7 @@ Cell[BoxData[
      RowBox[{"r", ",", 
       RowBox[{
        RowBox[{"2", "*", "n"}], "-", "q"}]}], "]"}], " ", "&&", " ", 
-    RowBox[{"PosQ", "[", 
-     RowBox[{"n", "-", "q"}], "]"}], " ", "&&", " ", 
+    RowBox[{"EqQ", "[", RowBox[{"q", ",", RowBox[{"n", "-", "1"}]}], "]"}], " ", "&&", " ", RowBox[{"PosQ", "[", RowBox[{"n", "-", "q"}], "]"}], " ", "&&", " ", 
     RowBox[{"Not", "[", 
      RowBox[{"IntegerQ", "[", "p", "]"}], "]"}], " ", "&&", " ", 
     RowBox[{"NeQ", "[", 

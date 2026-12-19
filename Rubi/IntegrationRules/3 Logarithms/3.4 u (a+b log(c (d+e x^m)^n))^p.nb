@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       145,          7]
-NotebookDataLength[    852599,      16616]
-NotebookOptionsPosition[    833981,      16162]
-NotebookOutlinePosition[    835543,      16214]
-CellTagsIndexPosition[    835500,      16211]
+NotebookDataLength[    852616,      16614]
+NotebookOptionsPosition[    833998,      16160]
+NotebookOutlinePosition[    835560,      16212]
+CellTagsIndexPosition[    835517,      16209]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -13239,8 +13239,7 @@ Cell[BoxData[
      RowBox[{"\[Integral]", 
       RowBox[{
        SuperscriptBox["x", 
-        RowBox[{"m", "+", 
-         FractionBox["1", "n"], "-", "1"}]], " ", 
+        RowBox[{FractionBox[RowBox[{"m", "+", "1"}], "n"], "-", "1"}]], " ", 
        SuperscriptBox[
         RowBox[{"(", 
          RowBox[{"f", "+", 
@@ -13344,8 +13343,7 @@ Cell[BoxData[
         RowBox[{
          RowBox[{"x", "^", 
           RowBox[{"(", 
-           RowBox[{"m", "+", 
-            RowBox[{"1", "/", "n"}], "-", "1"}], ")"}]}], "*", 
+           RowBox[{RowBox[{RowBox[{"(", RowBox[{"m", "+", "1"}], ")"}], "/", "n"}], "-", "1"}], ")"}]}], "*", 
          RowBox[{
           RowBox[{"(", 
            RowBox[{"f", "+", 

@@ -7018,7 +7018,7 @@ Cell[BoxData[
      FractionBox[
       SuperscriptBox[
        RowBox[{"(", 
-        RowBox[{"c", " ", "x"}], ")"}], "m"], 
+        RowBox[{"f", " ", "x"}], ")"}], "m"], 
       SuperscriptBox["x", "m"]]}]}], 
    RowBox[{"\[Integral]", 
     RowBox[{
@@ -7105,7 +7105,7 @@ Cell[BoxData[
      RowBox[{
       RowBox[{
        RowBox[{"(", 
-        RowBox[{"c", "*", "x"}], ")"}], "^", "m"}], "/", 
+        RowBox[{"f", "*", "x"}], ")"}], "^", "m"}], "/", 
       RowBox[{"x", "^", "m"}]}], "]"}], "*", 
     RowBox[{"Int", "[", 
      RowBox[{

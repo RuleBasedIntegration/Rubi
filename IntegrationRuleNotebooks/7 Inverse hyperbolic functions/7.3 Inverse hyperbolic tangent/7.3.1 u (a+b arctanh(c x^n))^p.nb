@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       145,          7]
-NotebookDataLength[   2856615,      60195]
-NotebookOptionsPosition[   2796521,      58812]
-NotebookOutlinePosition[   2798180,      58865]
-CellTagsIndexPosition[   2798137,      58862]
+NotebookDataLength[   2856600,      60195]
+NotebookOptionsPosition[   2796506,      58812]
+NotebookOutlinePosition[   2798165,      58865]
+CellTagsIndexPosition[   2798122,      58862]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -24094,7 +24094,7 @@ Cell[BoxData[
   RowBox[{
    RowBox[{
     RowBox[{
-     RowBox[{"-", "x"}], "*", 
+     "x", "*", 
      RowBox[{
       RowBox[{
        RowBox[{"(", 
