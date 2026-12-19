@@ -5074,12 +5074,12 @@ Cell[BoxData[
          RowBox[{"a", "+", 
           RowBox[{"b", "*", 
            RowBox[{"ArcTan", "[", 
-            RowBox[{"c", "*", "x"}], "]"}]}]}], ")"}], "^", "p"}]}], ",", 
-      "x"}], "]"}]}], " ", "/;", "\n", 
-   RowBox[{
-    RowBox[{"FreeQ", "[", 
-     RowBox[{
-      RowBox[{"{", 
+            RowBox[{"c", "*",RowBox[{"x","^","n"}]}], "]"}]}]}], ")"}], "^", "p"}]}], ",", 
+ "x"}], "]"}]}], " ", "/;", "\n", 
+ RowBox[{
+ RowBox[{"FreeQ", "[", 
+ RowBox[{
+   RowBox[{"{", 
        RowBox[{"a", ",", "b", ",", "c", ",", "d", ",", "m", ",", "n"}], "}"}],
        ",", "x"}], "]"}], " ", "&&", " ", 
     RowBox[{"IGtQ", "[", 
@@ -5182,12 +5182,12 @@ Cell[BoxData[
          RowBox[{"a", "+", 
           RowBox[{"b", "*", 
            RowBox[{"ArcCot", "[", 
-            RowBox[{"c", "*", "x"}], "]"}]}]}], ")"}], "^", "p"}]}], ",", 
-      "x"}], "]"}]}], " ", "/;", "\n", 
-   RowBox[{
-    RowBox[{"FreeQ", "[", 
-     RowBox[{
-      RowBox[{"{", 
+            RowBox[{"c", "*",RowBox[{"x","^","n"}]}], "]"}]}]}], ")"}], "^", "p"}]}], ",", 
+ "x"}], "]"}]}], " ", "/;", "\n", 
+ RowBox[{
+ RowBox[{"FreeQ", "[", 
+ RowBox[{
+   RowBox[{"{", 
        RowBox[{"a", ",", "b", ",", "c", ",", "d", ",", "m", ",", "n"}], "}"}],
        ",", "x"}], "]"}], " ", "&&", " ", 
     RowBox[{"IGtQ", "[", 

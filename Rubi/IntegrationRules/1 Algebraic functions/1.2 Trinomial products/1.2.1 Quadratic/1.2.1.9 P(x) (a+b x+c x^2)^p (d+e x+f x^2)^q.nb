@@ -2071,9 +2071,9 @@ Cell[BoxData[
     "\[Star]", " ", 
     RowBox[{"Int", "[", 
      RowBox[{
-      RowBox[{
-       RowBox[{
-        RowBox[{"(", 
+      RowBox[{"Px",
+"*",RowBox[{
+      RowBox[{"(", 
          RowBox[{"b", "+", 
           RowBox[{"2", "*", "c", "*", "x"}]}], ")"}], "^", 
         RowBox[{"(", 

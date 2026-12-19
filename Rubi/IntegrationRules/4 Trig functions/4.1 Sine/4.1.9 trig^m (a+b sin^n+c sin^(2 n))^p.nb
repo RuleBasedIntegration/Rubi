@@ -11133,17 +11133,17 @@ Cell["Program code:", "Subsubsection",
 
 Cell[BoxData[
  RowBox[{
-  RowBox[{"Int", "[", 
-   RowBox[{
-    RowBox[{
-     RowBox[{
-      RowBox[{"cot", "[", 
-       RowBox[{"d_.", "+", 
-        RowBox[{"e_.", "*", "x_"}]}], "]"}], "^", "m_."}], "*", 
-     RowBox[{
-      RowBox[{"(", 
-       RowBox[{"a_", "+", 
-        RowBox[{"b_.", "*", 
+ RowBox[{"Int", "[", 
+ RowBox[{
+ RowBox[{
+ RowBox[{
+ RowBox[{"cot", "[", 
+ RowBox[{"d_.", "+", 
+ RowBox[{"e_.", "*", "x_"}]}], "]"}], "^", "m_."}], "*", 
+ RowBox[{
+ RowBox[{"(", 
+ RowBox[{"a_", "+", 
+   RowBox[{"b_.", "*", 
          RowBox[{
           RowBox[{"(", 
            RowBox[{"f_.", "*", 
@@ -11219,12 +11219,12 @@ Cell[BoxData[
        RowBox[{
        "a", ",", "b", ",", "c", ",", "d", ",", "e", ",", "f", ",", "n"}], 
        "}"}], ",", "x"}], "]"}], " ", "&&", " ", 
-    RowBox[{"IntegerQ", "[", 
-     RowBox[{
-      RowBox[{"(", 
-       RowBox[{"m", "-", "1"}], ")"}], "/", "2"}], "]"}], " ", "&&", " ", 
-    RowBox[{"IntegerQ", "[", 
-     RowBox[{"2", "*", "p"}], "]"}]}]}]}]], "Code",
+    RowBox[{"EqQ","[",RowBox[{"n2",",",RowBox[{"2","*","n"}]}],"]"}],"&&",RowBox[{"IntegerQ", "[", 
+ RowBox[{
+ RowBox[{"(", 
+ RowBox[{"m", "-", "1"}], ")"}], "/", "2"}], "]"}], " ", "&&", " ", 
+ RowBox[{"IntegerQ", "[", 
+ RowBox[{"2", "*", "p"}], "]"}]}]}]}]], "Code",
  CellChangeTimes->{{3.494097279728842*^9, 3.494097309778884*^9}, 
    3.496441834031397*^9, 3.496442095051762*^9, 3.496528791863739*^9, 
    3.496528888643874*^9, 3.497575939976901*^9, 3.4975761146971455`*^9, 
@@ -11262,17 +11262,17 @@ Cell[BoxData[
 
 Cell[BoxData[
  RowBox[{
-  RowBox[{"Int", "[", 
-   RowBox[{
-    RowBox[{
-     RowBox[{
-      RowBox[{"tan", "[", 
-       RowBox[{"d_.", "+", 
-        RowBox[{"e_.", "*", "x_"}]}], "]"}], "^", "m_."}], "*", 
-     RowBox[{
-      RowBox[{"(", 
-       RowBox[{"a_", "+", 
-        RowBox[{"b_.", "*", 
+ RowBox[{"Int", "[", 
+ RowBox[{
+ RowBox[{
+ RowBox[{
+ RowBox[{"tan", "[", 
+ RowBox[{"d_.", "+", 
+ RowBox[{"e_.", "*", "x_"}]}], "]"}], "^", "m_."}], "*", 
+ RowBox[{
+ RowBox[{"(", 
+ RowBox[{"a_", "+", 
+   RowBox[{"b_.", "*", 
          RowBox[{
           RowBox[{"(", 
            RowBox[{"f_.", "*", 
@@ -11349,12 +11349,12 @@ Cell[BoxData[
        RowBox[{
        "a", ",", "b", ",", "c", ",", "d", ",", "e", ",", "f", ",", "n"}], 
        "}"}], ",", "x"}], "]"}], " ", "&&", " ", 
-    RowBox[{"IntegerQ", "[", 
-     RowBox[{
-      RowBox[{"(", 
-       RowBox[{"m", "-", "1"}], ")"}], "/", "2"}], "]"}], " ", "&&", " ", 
-    RowBox[{"IntegerQ", "[", 
-     RowBox[{"2", "*", "p"}], "]"}]}]}]}]], "Code",
+    RowBox[{"EqQ","[",RowBox[{"n2",",",RowBox[{"2","*","n"}]}],"]"}],"&&",RowBox[{"IntegerQ", "[", 
+ RowBox[{
+ RowBox[{"(", 
+ RowBox[{"m", "-", "1"}], ")"}], "/", "2"}], "]"}], " ", "&&", " ", 
+ RowBox[{"IntegerQ", "[", 
+ RowBox[{"2", "*", "p"}], "]"}]}]}]}]], "Code",
  CellChangeTimes->{{3.494097279728842*^9, 3.494097309778884*^9}, 
    3.496441834031397*^9, 3.496442095051762*^9, 3.496528791863739*^9, 
    3.496528888643874*^9, 3.497575939976901*^9, 3.4975761146971455`*^9, 

@@ -53,6 +53,6 @@ Int[(e_.*x_)^m_.*Cos[c_. + d_.*x_^2]*FresnelS[a_. + b_.*x_]^n_., x_Symbol] := Un
 Int[(e_.*x_)^m_.*Sin[c_. + d_.*x_^2]*FresnelC[a_. + b_.*x_]^n_., x_Symbol] := Unintegrable[(e*x)^m*Sin[c + d*x^2]*FresnelC[a + b*x]^n, x] /; FreeQ[{a, b, c, d, e, m, n}, x]
 Int[FresnelS[d_.*(a_. + b_.*Log[c_.*x_^n_.])], x_Symbol] := x*FresnelS[d*(a + b*Log[c*x^n])] - b*d*n*Int[Sin[Pi/2*(d*(a + b*Log[c*x^n]))^2], x] /; FreeQ[{a, b, c, d, n}, x]
 Int[FresnelC[d_.*(a_. + b_.*Log[c_.*x_^n_.])], x_Symbol] := x*FresnelC[d*(a + b*Log[c*x^n])] - b*d*n*Int[Cos[Pi/2*(d*(a + b*Log[c*x^n]))^2], x] /; FreeQ[{a, b, c, d, n}, x]
-Int[F_[d_.*(a_. + b_.*Log[c_.*x_^n_.])]/x_, x_Symbol] := 1/n*Subst[F[d*(a + b*x)], x, Log[c*x^n]] /; FreeQ[{a, b, c, d, n}, x] && MemberQ[{FresnelS, FresnelC}, F]
+Int[F_[d_.*(a_. + b_.*Log[c_.*x_^n_.])]/x_, x_Symbol] := 1/n*Subst[Int[F[d*(a + b*x)], x], x, Log[c*x^n]] /; FreeQ[{a, b, c, d, n}, x] && MemberQ[{FresnelS, FresnelC}, F]
 Int[(e_.*x_)^m_.*FresnelS[d_.*(a_. + b_.*Log[c_.*x_^n_.])], x_Symbol] := (e*x)^(m + 1)*FresnelS[d*(a + b*Log[c*x^n])]/(e*(m + 1)) - b*d*n/(m + 1)* Int[(e*x)^m*Sin[Pi/2*(d*(a + b*Log[c*x^n]))^2], x] /; FreeQ[{a, b, c, d, e, m, n}, x] && NeQ[m, -1]
 Int[(e_.*x_)^m_.*FresnelC[d_.*(a_. + b_.*Log[c_.*x_^n_.])], x_Symbol] := (e*x)^(m + 1)*FresnelC[d*(a + b*Log[c*x^n])]/(e*(m + 1)) - b*d*n/(m + 1)* Int[(e*x)^m*Cos[Pi/2*(d*(a + b*Log[c*x^n]))^2], x] /; FreeQ[{a, b, c, d, e, m, n}, x] && NeQ[m, -1]

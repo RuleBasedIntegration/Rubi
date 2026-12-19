@@ -52,7 +52,7 @@ FreeQ[{a,b,c,d,e,f,p,q},x] && PolyQ[Px,x] && EqQ[b^2-4*a*c,0] && Not[IntegerQ[p]
 
 (* ::Code:: *)
 Int[Px_*(a_+b_.*x_+c_.*x_^2)^p_.*(d_.+f_.*x_^2)^q_.,x_Symbol] :=
-  (a+b*x+c*x^2)^FracPart[p]/((4*c)^IntPart[p]*(b+2*c*x)^(2*FracPart[p])) \[Star] Int[(b+2*c*x)^(2*p)*(d+f*x^2)^q,x] /;
+  (a+b*x+c*x^2)^FracPart[p]/((4*c)^IntPart[p]*(b+2*c*x)^(2*FracPart[p])) \[Star] Int[Px*(b+2*c*x)^(2*p)*(d+f*x^2)^q,x] /;
 FreeQ[{a,b,c,d,f,p,q},x] && PolyQ[Px,x] && EqQ[b^2-4*a*c,0] && Not[IntegerQ[p]]
 
 

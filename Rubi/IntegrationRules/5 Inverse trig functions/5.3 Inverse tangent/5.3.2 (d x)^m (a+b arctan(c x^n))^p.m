@@ -21,7 +21,7 @@ Int[x_^m_.*(a_. + b_.*ArcTan[c_.*x_^n_])^p_, x_Symbol] := With[{k = Denominator[
 Int[x_^m_.*(a_. + b_.*ArcCot[c_.*x_^n_])^p_, x_Symbol] := With[{k = Denominator[n]}, k*Subst[Int[x^(k*(m + 1) - 1)*(a + b*ArcCot[c*x^(k*n)])^p, x], x, x^(1/k)]] /; FreeQ[{a, b, c}, x] && IGtQ[p, 1] && FractionQ[n]
 Int[(d_*x_)^m_*(a_. + b_.*ArcTan[c_.*x_^n_.]), x_Symbol] := (d*x)^(m + 1)*(a + b*ArcTan[c*x^n])/(d*(m + 1)) - b*c*n/(d^n*(m + 1))*Int[(d*x)^(m + n)/(1 + c^2*x^(2*n)), x] /; FreeQ[{a, b, c, d, m, n}, x] && IntegerQ[n] && NeQ[m, -1]
 Int[(d_*x_)^m_*(a_. + b_.*ArcCot[c_.*x_^n_.]), x_Symbol] := (d*x)^(m + 1)*(a + b*ArcCot[c*x^n])/(d*(m + 1)) + b*c*n/(d^n*(m + 1))*Int[(d*x)^(m + n)/(1 + c^2*x^(2*n)), x] /; FreeQ[{a, b, c, d, m, n}, x] && IntegerQ[n] && NeQ[m, -1]
-Int[(d_.*x_)^m_*(a_. + b_.*ArcTan[c_.*x_^n_])^p_., x_Symbol] := d^IntPart[m]*(d*x)^FracPart[m]/x^FracPart[m]* Int[x^m*(a + b*ArcTan[c*x])^p, x] /; FreeQ[{a, b, c, d, m, n}, x] && IGtQ[p, 0] && (EqQ[p, 1] || RationalQ[m, n])
-Int[(d_.*x_)^m_*(a_. + b_.*ArcCot[c_.*x_^n_])^p_., x_Symbol] := d^IntPart[m]*(d*x)^FracPart[m]/x^FracPart[m]* Int[x^m*(a + b*ArcCot[c*x])^p, x] /; FreeQ[{a, b, c, d, m, n}, x] && IGtQ[p, 0] && (EqQ[p, 1] || RationalQ[m, n])
+Int[(d_.*x_)^m_*(a_. + b_.*ArcTan[c_.*x_^n_])^p_., x_Symbol] := d^IntPart[m]*(d*x)^FracPart[m]/x^FracPart[m]* Int[x^m*(a + b*ArcTan[c*x^n])^p, x] /; FreeQ[{a, b, c, d, m, n}, x] && IGtQ[p, 0] && (EqQ[p, 1] || RationalQ[m, n])
+Int[(d_.*x_)^m_*(a_. + b_.*ArcCot[c_.*x_^n_])^p_., x_Symbol] := d^IntPart[m]*(d*x)^FracPart[m]/x^FracPart[m]* Int[x^m*(a + b*ArcCot[c*x^n])^p, x] /; FreeQ[{a, b, c, d, m, n}, x] && IGtQ[p, 0] && (EqQ[p, 1] || RationalQ[m, n])
 Int[(d_.*x_)^m_.*(a_. + b_.*ArcTan[c_.*x_^n_.])^p_., x_Symbol] := Unintegrable[(d*x)^m*(a + b*ArcTan[c*x^n])^p, x] /; FreeQ[{a, b, c, d, m, n, p}, x]
 Int[(d_.*x_)^m_.*(a_. + b_.*ArcCot[c_.*x_^n_.])^p_., x_Symbol] := Unintegrable[(d*x)^m*(a + b*ArcCot[c*x^n])^p, x] /; FreeQ[{a, b, c, d, m, n, p}, x]

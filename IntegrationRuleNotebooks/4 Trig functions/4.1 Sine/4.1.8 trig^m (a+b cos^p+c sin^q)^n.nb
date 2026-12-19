@@ -666,11 +666,11 @@ Cell[BoxData[
                RowBox[{"b", "*", 
                 RowBox[{
                  RowBox[{"(", 
-                  RowBox[{"1", "+", 
-                   RowBox[{
-                    RowBox[{"f", "^", "2"}], "*", 
-                    RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
-                 RowBox[{"(", 
+                  RowBox[{"f","*","x"}],")"}],"^","p"}],"*",RowBox[{RowBox[{"(",RowBox[{"1", "+", 
+ RowBox[{
+ RowBox[{"f", "^", "2"}], "*", 
+ RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
+           RowBox[{"(", 
                   RowBox[{
                    RowBox[{"q", "/", "2"}], "-", 
                    RowBox[{"p", "/", "2"}]}], ")"}]}]}], "+", 
@@ -789,11 +789,11 @@ Cell[BoxData[
                RowBox[{"b", "*", 
                 RowBox[{
                  RowBox[{"(", 
-                  RowBox[{"1", "+", 
-                   RowBox[{
-                    RowBox[{"f", "^", "2"}], "*", 
-                    RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
-                 RowBox[{"(", 
+                  RowBox[{"f","*","x"}],")"}],"^","p"}],"*",RowBox[{RowBox[{"(",RowBox[{"1", "+", 
+ RowBox[{
+ RowBox[{"f", "^", "2"}], "*", 
+ RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
+           RowBox[{"(", 
                   RowBox[{
                    RowBox[{"q", "/", "2"}], "-", 
                    RowBox[{"p", "/", "2"}]}], ")"}]}]}], "+", 
@@ -2047,11 +2047,11 @@ Cell[BoxData[
                RowBox[{"b", "*", 
                 RowBox[{
                  RowBox[{"(", 
-                  RowBox[{"1", "+", 
-                   RowBox[{
-                    RowBox[{"f", "^", "2"}], "*", 
-                    RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
-                 RowBox[{"(", 
+                  RowBox[{"f","*","x"}],")"}],"^","p"}],"*",RowBox[{RowBox[{"(",RowBox[{"1", "+", 
+ RowBox[{
+ RowBox[{"f", "^", "2"}], "*", 
+ RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
+           RowBox[{"(", 
                   RowBox[{
                    RowBox[{"q", "/", "2"}], "-", 
                    RowBox[{"p", "/", "2"}]}], ")"}]}]}], "+", 
@@ -2171,11 +2171,11 @@ Cell[BoxData[
                RowBox[{"b", "*", 
                 RowBox[{
                  RowBox[{"(", 
-                  RowBox[{"1", "+", 
-                   RowBox[{
-                    RowBox[{"f", "^", "2"}], "*", 
-                    RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
-                 RowBox[{"(", 
+                  RowBox[{"f","*","x"}],")"}],"^","p"}],"*",RowBox[{RowBox[{"(",RowBox[{"1", "+", 
+ RowBox[{
+ RowBox[{"f", "^", "2"}], "*", 
+ RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
+           RowBox[{"(", 
                   RowBox[{
                    RowBox[{"q", "/", "2"}], "-", 
                    RowBox[{"p", "/", "2"}]}], ")"}]}]}], "+", 
