@@ -18120,19 +18120,19 @@ Cell[BoxData[
     "x_Symbol"}], "]"}], " ", ":=", "\n", "  ", 
   RowBox[{
    RowBox[{
-    RowBox[{"d", "^", "m"}], "*", 
-    RowBox[{
-     RowBox[{
-      RowBox[{"(", 
-       RowBox[{"a", "+", 
-        RowBox[{"b", "*", "x"}], "+", 
-        RowBox[{"c", "*", 
-         RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
-      RowBox[{"FracPart", "[", "p", "]"}]}], "/", 
+    RowBox[{"d", "^",RowBox[{"(",RowBox[{"m","+",RowBox[{"IntPart","[","p","]"}]}],")"}]}], "*", 
+ RowBox[{
+ RowBox[{
+ RowBox[{"(", 
+ RowBox[{"a", "+", 
+ RowBox[{"b", "*", "x"}], "+", 
+ RowBox[{"c", "*", 
+ RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
+ RowBox[{"FracPart", "[", "p", "]"}]}], "/", 
+ RowBox[{"(", 
+ RowBox[{
+ RowBox[{
      RowBox[{"(", 
-      RowBox[{
-       RowBox[{
-        RowBox[{"(", 
          RowBox[{"1", "+", 
           RowBox[{"e", "*", 
            RowBox[{"x", "/", "d"}]}]}], ")"}], "^", 

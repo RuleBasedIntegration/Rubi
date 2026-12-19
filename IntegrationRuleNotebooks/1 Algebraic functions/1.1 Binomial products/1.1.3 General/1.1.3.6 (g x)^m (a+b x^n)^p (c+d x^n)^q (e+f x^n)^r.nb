@@ -10289,7 +10289,7 @@ Cell[BoxData[
       "]"}]}], " ", "+", " ", "\n", "  ", 
     RowBox[{
      RowBox[{"f", "/", 
-      RowBox[{"e", "^", "n"}]}], "*", 
+      RowBox[{"g", "^", "n"}]}], "*", 
      RowBox[{"Int", "[", 
       RowBox[{
        RowBox[{
@@ -10730,7 +10730,7 @@ Cell[BoxData[
     " ", "\n", "  ", 
     RowBox[{
      RowBox[{"f", "/", 
-      RowBox[{"e", "^", "n"}]}], "*", 
+      RowBox[{"g", "^", "n"}]}], "*", 
      RowBox[{"Int", "[", 
       RowBox[{
        RowBox[{
