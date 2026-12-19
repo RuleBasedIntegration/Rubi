@@ -2302,17 +2302,17 @@ Cell[BoxData[
            RowBox[{
             RowBox[{
              RowBox[{"(", 
-              RowBox[{"b", "+", 
-               RowBox[{"a", "*", 
-                RowBox[{
-                 RowBox[{"(", 
-                  RowBox[{"f", "*", "x"}], ")"}], "^", "n"}]}]}], ")"}], "^", 
-             "p"}], "/", 
-            RowBox[{
-             RowBox[{"(", 
-              RowBox[{"f", "*", "x"}], ")"}], "^", 
-             RowBox[{"(", 
-              RowBox[{"n", "*", "p"}], ")"}]}]}]}], ",", "x"}], "]"}], ",", 
+              RowBox[{"c",
+"+", RowBox[{"b", "*",
+RowBox[{RowBox[{"(", RowBox[{"f", "*", "x"}],
+")"}], "^", "n"}]}], "+",
+RowBox[{"a", "*", RowBox[{RowBox[{"(", RowBox[{"f",
+"*", "x"}], ")"}], "^",
+RowBox[{"(", RowBox[{"2", "*",
+"n"}], ")"}]}]}]}], ")"}], "^",
+"p"}], "/", RowBox[{RowBox[{"(", RowBox[{"f",
+"*", "x"}], ")"}], "^",
+               RowBox[{"(", RowBox[{"2", "*", "n", "*", "p"}], ")"}]}]}]}], ",", "x"}], "]"}], ",", 
         "x", ",", 
         RowBox[{
          RowBox[{"Cos", "[", 
@@ -5304,7 +5304,7 @@ Cell[BoxData[
                 RowBox[{
                  RowBox[{"(", 
                   RowBox[{"f", "*", "x"}], ")"}], "^", "n"}]}], "+", 
-               RowBox[{"c", "*", 
+               RowBox[{"a", "*", 
                 RowBox[{
                  RowBox[{"(", 
                   RowBox[{"f", "*", "x"}], ")"}], "^", 
