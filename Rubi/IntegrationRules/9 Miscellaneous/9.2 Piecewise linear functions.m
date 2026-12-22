@@ -80,7 +80,7 @@ Int[v_^n_/u_,x_Symbol] :=
   With[{a=Simplify[D[u,x]],b=Simplify[D[v,x]]},
   v^(n+1)/((n+1)*(b*u-a*v))*Hypergeometric2F1[1,n+1,n+2,-a*v/(b*u-a*v)] /;
  NeQ[b*u-a*v,0]] /;
-PiecewiseLinearQ[u,v,x] && Not[IntegerQ[n]]
+FreeQ[n,x] && PiecewiseLinearQ[u,v,x] && Not[IntegerQ[n]]
 
 
 (* ::Code:: *)
@@ -147,7 +147,7 @@ Int[u_^m_*v_^n_,x_Symbol] :=
   -u^(m+1)*v^(n+1)/((m+1)*(b*u-a*v)) + 
   b*(m+n+2)/((m+1)*(b*u-a*v)) \[Star] Int[u^(m+1)*v^n,x] /;
  NeQ[b*u-a*v,0]] /;
-PiecewiseLinearQ[u,v,x] && NeQ[m+n+2,0] && LtQ[m,-1]
+FreeQ[{m,n},x] && PiecewiseLinearQ[u,v,x] && NeQ[m+n+2,0] && LtQ[m,-1]
 
 
 (* ::Code:: *)
@@ -156,7 +156,7 @@ Int[u_^m_*v_^n_,x_Symbol] :=
   -u^(m+1)*v^(n+1)/((m+1)*(b*u-a*v)) + 
   b*(m+n+2)/((m+1)*(b*u-a*v)) \[Star] Int[u^Simplify[m+1]*v^n,x] /;
  NeQ[b*u-a*v,0]] /;
-PiecewiseLinearQ[u,v,x] && Not[RationalQ[m]] && SumSimplerQ[m,1]
+FreeQ[{m,n},x] && PiecewiseLinearQ[u,v,x] && Not[RationalQ[m]] && SumSimplerQ[m,1]
 
 
 (* ::Code:: *)
