@@ -4221,11 +4221,11 @@ Cell[BoxData[
    "]"}], " ", ":=", "\n", "  ", 
   RowBox[{
    RowBox[{
-    RowBox[{"Pi", "*", 
-     RowBox[{"b", "/", 
-      RowBox[{"(", 
-       RowBox[{"2", "*", "d"}], ")"}]}]}], " ", "\[Star]", " ", 
-    RowBox[{"Subst", "[", 
+    RowBox[{
+     "1", "/", 
+      
+       "b"}], " ", "\[Star]", " ", 
+                                                                 RowBox[{"Subst", "[", 
      RowBox[{
       RowBox[{"Int", "[", 
        RowBox[{

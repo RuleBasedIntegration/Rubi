@@ -4213,11 +4213,11 @@ Cell[BoxData[
        RowBox[{"b_.", "*", "x_"}], "]"}], "^", "n_."}]}], ",", "x_Symbol"}], 
    "]"}], " ", ":=", "\n", "  ", 
   RowBox[{
-   RowBox[{"Pi", "*", 
-    RowBox[{"b", "/", 
-     RowBox[{"(", 
-      RowBox[{"2", "*", "d"}], ")"}]}], "*", 
-    RowBox[{"Subst", "[", 
+   RowBox[{RowBox[{
+    "1", "/", 
+      
+      "b"}], "*", 
+                                                      RowBox[{"Subst", "[", 
      RowBox[{
       RowBox[{"Int", "[", 
        RowBox[{
