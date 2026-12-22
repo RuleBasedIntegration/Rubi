@@ -30296,9 +30296,9 @@ Cell[BoxData[
      "\n", "  ", 
      RowBox[{
       RowBox[{
-       RowBox[{"ff", "^", 
-        RowBox[{"(", 
-         RowBox[{"m", "+", "1"}], ")"}]}], "/", "f"}], " ", "\[Star]", " ", 
+       "ff"                                                                    
+
+, "/", "f"}], " ", "\[Star]", " ", 
       RowBox[{"Subst", "[", 
        RowBox[{
         RowBox[{"Int", "[", 
@@ -30306,7 +30306,7 @@ Cell[BoxData[
           RowBox[{
            RowBox[{
             RowBox[{"(", 
-             RowBox[{"d", "*", "x"}], ")"}], "^", "m"}], "*", 
+             RowBox[{"d", "*", "ff", "*", "x"}], ")"}], "^", "m"}], "*", 
            RowBox[{
             RowBox[{
              RowBox[{"(", 
