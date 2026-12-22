@@ -4069,25 +4069,25 @@ Cell[BoxData[
               "2"}], ")"}]}], "*", 
            RowBox[{
             RowBox[{"ExpandToSum", "[", 
-             RowBox[{
-              RowBox[{
-               RowBox[{"c", "*", 
-                RowBox[{"x", "^", 
-                 RowBox[{"(", 
-                  RowBox[{"2", "*", "n"}], ")"}]}]}], "+", 
-               RowBox[{"b", "*", 
-                RowBox[{"x", "^", "n"}], "*", 
-                RowBox[{
-                 RowBox[{"(", 
+ RowBox[{
+ RowBox[{
+ RowBox[{"c", "*", 
+ RowBox[{RowBox[{"(",RowBox[{"g","*","x"}],")"}],"^",
+ RowBox[{"(", 
+ RowBox[{"2", "*", "n"}], ")"}]}]}], "+", 
+ RowBox[{"b", "*", 
+ RowBox[{RowBox[{"(",RowBox[{"g","*","x"}],")"}],"^","n"}], "*", 
+ RowBox[{
+        RowBox[{"(", 
                   RowBox[{"1", "-", 
-                   RowBox[{"x", "^", "2"}]}], ")"}], "^", 
+                   RowBox[{RowBox[{"g","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
                  RowBox[{"(", 
                   RowBox[{"n", "/", "2"}], ")"}]}]}], "+", 
                RowBox[{"a", "*", 
                 RowBox[{
                  RowBox[{"(", 
                   RowBox[{"1", "-", 
-                   RowBox[{"x", "^", "2"}]}], ")"}], "^", "n"}]}]}], ",", 
+                   RowBox[{RowBox[{"g","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", "n"}]}]}], ",", 
               "x"}], "]"}], "^", "p"}]}], ",", "x"}], "]"}], ",", "x", ",", 
         RowBox[{
          RowBox[{"Sin", "[", 
@@ -4193,25 +4193,25 @@ Cell[BoxData[
               "2"}], ")"}]}], "*", 
            RowBox[{
             RowBox[{"ExpandToSum", "[", 
-             RowBox[{
-              RowBox[{
-               RowBox[{"c", "*", 
-                RowBox[{"x", "^", 
-                 RowBox[{"(", 
-                  RowBox[{"2", "*", "n"}], ")"}]}]}], "+", 
-               RowBox[{"b", "*", 
-                RowBox[{"x", "^", "n"}], "*", 
-                RowBox[{
-                 RowBox[{"(", 
+ RowBox[{
+ RowBox[{
+ RowBox[{"c", "*", 
+ RowBox[{RowBox[{"(",RowBox[{"g","*","x"}],")"}],"^",
+ RowBox[{"(", 
+ RowBox[{"2", "*", "n"}], ")"}]}]}], "+", 
+ RowBox[{"b", "*", 
+ RowBox[{RowBox[{"(",RowBox[{"g","*","x"}],")"}],"^","n"}], "*", 
+ RowBox[{
+        RowBox[{"(", 
                   RowBox[{"1", "-", 
-                   RowBox[{"x", "^", "2"}]}], ")"}], "^", 
+                   RowBox[{RowBox[{"g","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
                  RowBox[{"(", 
                   RowBox[{"n", "/", "2"}], ")"}]}]}], "+", 
                RowBox[{"a", "*", 
                 RowBox[{
                  RowBox[{"(", 
                   RowBox[{"1", "-", 
-                   RowBox[{"x", "^", "2"}]}], ")"}], "^", "n"}]}]}], ",", 
+                   RowBox[{RowBox[{"g","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", "n"}]}]}], ",", 
               "x"}], "]"}], "^", "p"}]}], ",", "x"}], "]"}], ",", "x", ",", 
         RowBox[{
          RowBox[{"Cos", "[", 
