@@ -1095,8 +1095,8 @@ Cell[BoxData[
        RowBox[{"2", "*", "p"}], ")"}]}]}], " ", "\[Star]", " ", 
     RowBox[{"Int", "[", 
      RowBox[{
-      RowBox[{"u", "*", 
-       RowBox[{
+      RowBox[{
+                 RowBox[{
         RowBox[{"(", 
          RowBox[{"b", "+", 
           RowBox[{"2", "*", "c", "*", 
@@ -1212,8 +1212,8 @@ Cell[BoxData[
        RowBox[{"2", "*", "p"}], ")"}]}]}], " ", "\[Star]", " ", 
     RowBox[{"Int", "[", 
      RowBox[{
-      RowBox[{"u", "*", 
-       RowBox[{
+      RowBox[{
+                 RowBox[{
         RowBox[{"(", 
          RowBox[{"b", "+", 
           RowBox[{"2", "*", "c", "*", 
