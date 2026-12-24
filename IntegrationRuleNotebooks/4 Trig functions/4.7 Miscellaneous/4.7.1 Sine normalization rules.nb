@@ -3318,13 +3318,13 @@ Cell[BoxData[
      RowBox[{
       RowBox[{"(", 
        RowBox[{"c_.", "*", 
-        RowBox[{"sec", "[", 
+        RowBox[{"csc", "[", 
          RowBox[{"a_.", "+", 
           RowBox[{"b_.", "*", "x_"}]}], "]"}]}], ")"}], "^", "m_."}], "*", 
      RowBox[{
       RowBox[{"(", 
        RowBox[{"d_.", "*", 
-        RowBox[{"cos", "[", 
+        RowBox[{"sin", "[", 
          RowBox[{"a_.", "+", 
           RowBox[{"b_.", "*", "x_"}]}], "]"}]}], ")"}], "^", "n_."}]}], ",", 
     "x_Symbol"}], "]"}], " ", ":=", "\n", "  ", 
