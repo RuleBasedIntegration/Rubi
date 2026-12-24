@@ -13239,8 +13239,7 @@ Cell[BoxData[
      RowBox[{"\[Integral]", 
       RowBox[{
        SuperscriptBox["x", 
-        RowBox[{"m", "+", 
-         FractionBox["1", "n"], "-", "1"}]], " ", 
+        RowBox[{FractionBox[RowBox[{"m", "+", "1"}], "n"], "-", "1"}]], " ", 
        SuperscriptBox[
         RowBox[{"(", 
          RowBox[{"f", "+", 
@@ -13344,8 +13343,7 @@ Cell[BoxData[
         RowBox[{
          RowBox[{"x", "^", 
           RowBox[{"(", 
-           RowBox[{"m", "+", 
-            RowBox[{"1", "/", "n"}], "-", "1"}], ")"}]}], "*", 
+           RowBox[{RowBox[{RowBox[{"(", RowBox[{"m", "+", "1"}], ")"}], "/", "n"}], "-", "1"}], ")"}]}], "*", 
          RowBox[{
           RowBox[{"(", 
            RowBox[{"f", "+", 
