@@ -20182,7 +20182,7 @@ Cell[BoxData[
         RowBox[{"(", 
          RowBox[{"n", "*", 
           RowBox[{"ArcTanh", "[", 
-           RowBox[{"a", "*", "x"}], "]"}]}], ")"}]}]}], ",", "x"}], "]"}]}], 
+           RowBox[{"a", "+", RowBox[{"b", "*", "x"}]}], "]"}]}], ")"}]}]}], ",", "x"}], "]"}]}], 
    " ", "/;", "\n", 
    RowBox[{
     RowBox[{"FreeQ", "[", 
@@ -38718,7 +38718,7 @@ Cell[BoxData[
         RowBox[{"(", 
          RowBox[{"n", "*", 
           RowBox[{"ArcCoth", "[", 
-           RowBox[{"a", "*", "x"}], "]"}]}], ")"}]}]}], ",", "x"}], "]"}]}], 
+           RowBox[{"a", "+", RowBox[{"b", "*", "x"}]}], "]"}]}], ")"}]}]}], ",", "x"}], "]"}]}], 
    " ", "/;", "\n", 
    RowBox[{
     RowBox[{"FreeQ", "[", 
