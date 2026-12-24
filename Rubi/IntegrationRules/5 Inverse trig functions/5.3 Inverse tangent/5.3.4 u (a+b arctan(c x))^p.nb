@@ -39561,7 +39561,8 @@ Cell[BoxData[
   " ", ":=", "\n", "  ", 
   RowBox[{
    RowBox[{
-    RowBox[{
+    RowBox[{"-", 
+     RowBox[{
      RowBox[{
       RowBox[{"(", 
        RowBox[{"a", "+", 
@@ -39577,7 +39578,7 @@ Cell[BoxData[
       RowBox[{"(", 
        RowBox[{"b", "*", "c", "*", "d", "*", 
         RowBox[{"(", 
-         RowBox[{"p", "+", "1"}], ")"}]}], ")"}]}]}], " ", "-", " ", "\n", 
+         RowBox[{"p", "+", "1"}], ")"}]}], ")"}]}]}]}], " ", "+", " ", "\n", 
     "  ", 
     RowBox[{
      RowBox[{"g", "/", 
