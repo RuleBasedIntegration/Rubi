@@ -4221,11 +4221,11 @@ Cell[BoxData[
    "]"}], " ", ":=", "\n", "  ", 
   RowBox[{
    RowBox[{
-    RowBox[{"Pi", "*", 
-     RowBox[{"b", "/", 
-      RowBox[{"(", 
-       RowBox[{"2", "*", "d"}], ")"}]}]}], " ", "\[Star]", " ", 
-    RowBox[{"Subst", "[", 
+    RowBox[{
+     "1", "/", 
+      
+       "b"}], " ", "\[Star]", " ", 
+                                                                 RowBox[{"Subst", "[", 
      RowBox[{
       RowBox[{"Int", "[", 
        RowBox[{
@@ -10996,11 +10996,11 @@ Cell[BoxData[
     RowBox[{"1", "/", "n"}], " ", "\[Star]", " ", 
     RowBox[{"Subst", "[", 
      RowBox[{
-      RowBox[{"F", "[", 
-       RowBox[{"d", "*", 
-        RowBox[{"(", 
-         RowBox[{"a", "+", 
-          RowBox[{"b", "*", "x"}]}], ")"}]}], "]"}], ",", "x", ",", 
+      RowBox[{"Int",
+"[",RowBox[{RowBox[{"F","[",
+RowBox[{"d","*",RowBox[{"(",RowBox[{"a",
+"+",RowBox[{"b","*","x"}]}],
+")"}]}],"]"}], ",", "x"}], "]"}], ",", "x", ",", 
       RowBox[{"Log", "[", 
        RowBox[{"c", "*", 
         RowBox[{"x", "^", "n"}]}], "]"}]}], "]"}]}], " ", "/;", "\n", 

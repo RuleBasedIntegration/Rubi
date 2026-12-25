@@ -109,14 +109,14 @@ FreeQ[{a,b,c,d,e,f,g,m,p},x]
 (* ::Code:: *)
 Int[(g_.*x_)^m_.*(a_+b_.*x_^2)^p_.*(c_+d_.*x_^2)^q_.*(e_+f_.*x_^2),x_Symbol] :=
   e \[Star] Int[(g*x)^m*(a+b*x^2)^p*(c+d*x^2)^q,x] + 
-  f/e^2 \[Star] Int[(g*x)^(m+2)*(a+b*x^2)^p*(c+d*x^2)^q,x] /;
+  f/g^2 \[Star] Int[(g*x)^(m+2)*(a+b*x^2)^p*(c+d*x^2)^q,x] /;
 FreeQ[{a,b,c,d,e,f,g,m,p,q},x]
 
 
 (* ::Code:: *)
 Int[(g_.*x_)^m_.*(a_+b_.*x_^2)^p_.*(c_+d_.*x_^2)^q_.*(e_+f_.*x_^2)^r_.,x_Symbol] :=
   e \[Star] Int[(g*x)^m*(a+b*x^2)^p*(c+d*x^2)^q*(e+f*x^2)^(r-1),x] + 
-  f/e^2 \[Star] Int[(g*x)^(m+2)*(a+b*x^2)^p*(c+d*x^2)^q*(e+f*x^2)^(r-1),x] /;
+  f/g^2 \[Star] Int[(g*x)^(m+2)*(a+b*x^2)^p*(c+d*x^2)^q*(e+f*x^2)^(r-1),x] /;
 FreeQ[{a,b,c,d,e,f,g,m,p,q},x] && IGtQ[r,0]
 
 

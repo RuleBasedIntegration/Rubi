@@ -10292,7 +10292,7 @@ Cell[BoxData[
       "]"}]}], " ", "+", " ", "\n", "  ", 
     RowBox[{
      RowBox[{"f", "/", 
-      RowBox[{"e", "^", "n"}]}], " ", "\[Star]", " ", 
+      RowBox[{"g", "^", "n"}]}], " ", "\[Star]", " ", 
      RowBox[{"Int", "[", 
       RowBox[{
        RowBox[{
@@ -10736,7 +10736,7 @@ Cell[BoxData[
     " ", "\n", "  ", 
     RowBox[{
      RowBox[{"f", "/", 
-      RowBox[{"e", "^", "n"}]}], " ", "\[Star]", " ", 
+      RowBox[{"g", "^", "n"}]}], " ", "\[Star]", " ", 
      RowBox[{"Int", "[", 
       RowBox[{
        RowBox[{

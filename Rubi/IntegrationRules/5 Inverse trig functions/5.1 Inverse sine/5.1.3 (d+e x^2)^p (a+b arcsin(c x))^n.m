@@ -4,7 +4,7 @@
 (* Int[(a_.+b_.*ArcSin[c_.*x_])^n_./Sqrt[d_+e_.*x_^2],x_Symbol] := 1/c*Simp[Sqrt[1-c^2*x^2]/Sqrt[d+e*x^2]]*Subst[Int[(a+b*x)^n,x],x, ArcSin[c*x]] /; FreeQ[{a,b,c,d,e,n},x] && EqQ[c^2*d+e,0] *)
 (* Int[(a_.+b_.*ArcCos[c_.*x_])^n_./Sqrt[d_+e_.*x_^2],x_Symbol] := -1/c*Simp[Sqrt[1-c^2*x^2]/Sqrt[d+e*x^2]]*Subst[Int[(a+b*x)^n,x],x, ArcCos[c*x]] /; FreeQ[{a,b,c,d,e,n},x] && EqQ[c^2*d+e,0] *)
 Int[1/(Sqrt[d_ + e_.*x_^2]*(a_. + b_.*ArcSin[c_.*x_])), x_Symbol] := 1/(b*c)*Simp[Sqrt[1 - c^2*x^2]/Sqrt[d + e*x^2]]* Log[a + b*ArcSin[c*x]] /; FreeQ[{a, b, c, d, e}, x] && EqQ[c^2*d + e, 0]
-Int[1/(Sqrt[d_ + e_.*x_^2]*(a_. + b_.*ArcCos[c_.*x_])), x_Symbol] := -1/(b*c)*Simp[Sqrt[1 - c^2*x^2]/Sqrt[d + e*x^2]]* Log[a + b*ArcCos[c*x]]/(b*c*Sqrt[d]) /; FreeQ[{a, b, c, d, e}, x] && EqQ[c^2*d + e, 0]
+Int[1/(Sqrt[d_ + e_.*x_^2]*(a_. + b_.*ArcCos[c_.*x_])), x_Symbol] := -1/(b*c)*Simp[Sqrt[1 - c^2*x^2]/Sqrt[d + e*x^2]]* Log[a + b*ArcCos[c*x]] /; FreeQ[{a, b, c, d, e}, x] && EqQ[c^2*d + e, 0]
 Int[(a_. + b_.*ArcSin[c_.*x_])^n_./Sqrt[d_ + e_.*x_^2], x_Symbol] := 1/(b*c*(n + 1))* Simp[Sqrt[1 - c^2*x^2]/ Sqrt[d + e*x^2]]*(a + b*ArcSin[c*x])^(n + 1) /; FreeQ[{a, b, c, d, e, n}, x] && EqQ[c^2*d + e, 0] && NeQ[n, -1]
 Int[(a_. + b_.*ArcCos[c_.*x_])^n_./Sqrt[d_ + e_.*x_^2], x_Symbol] := -1/(b*c*(n + 1))* Simp[Sqrt[1 - c^2*x^2]/ Sqrt[d + e*x^2]]*(a + b*ArcCos[c*x])^(n + 1) /; FreeQ[{a, b, c, d, e, n}, x] && EqQ[c^2*d + e, 0] && NeQ[n, -1]
 Int[(d_ + e_.*x_^2)^p_.*(a_. + b_.*ArcSin[c_.*x_]), x_Symbol] := With[{u = IntHide[(d + e*x^2)^p, x]}, Dist[a + b*ArcSin[c*x], u, x] - b*c*Int[SimplifyIntegrand[u/Sqrt[1 - c^2*x^2], x], x]] /; FreeQ[{a, b, c, d, e}, x] && EqQ[c^2*d + e, 0] && IGtQ[p, 0]

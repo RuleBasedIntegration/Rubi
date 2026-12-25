@@ -1092,8 +1092,8 @@ Cell[BoxData[
        RowBox[{"2", "*", "p"}], ")"}]}]}], " ", "\[Star]", " ", 
     RowBox[{"Int", "[", 
      RowBox[{
-      RowBox[{"u", "*", 
-       RowBox[{
+      RowBox[{
+                 RowBox[{
         RowBox[{"(", 
          RowBox[{"b", "+", 
           RowBox[{"2", "*", "c", "*", 
@@ -1208,8 +1208,8 @@ Cell[BoxData[
        RowBox[{"2", "*", "p"}], ")"}]}]}], " ", "\[Star]", " ", 
     RowBox[{"Int", "[", 
      RowBox[{
-      RowBox[{"u", "*", 
-       RowBox[{
+      RowBox[{
+                 RowBox[{
         RowBox[{"(", 
          RowBox[{"b", "+", 
           RowBox[{"2", "*", "c", "*", 
@@ -3631,20 +3631,20 @@ Cell[BoxData[
           RowBox[{
            RowBox[{
             RowBox[{"ExpandToSum", "[", 
-             RowBox[{
-              RowBox[{"c", "+", 
-               RowBox[{"b", "*", 
-                RowBox[{
-                 RowBox[{"(", 
-                  RowBox[{"1", "+", 
-                   RowBox[{"x", "^", "2"}]}], ")"}], "^", 
+ RowBox[{
+ RowBox[{"c", "+", 
+ RowBox[{"b", "*", 
+ RowBox[{
+ RowBox[{"(", 
+                RowBox[{"1", "+", 
+                   RowBox[{RowBox[{"f","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
                  RowBox[{"(", 
                   RowBox[{"n", "/", "2"}], ")"}]}]}], "+", 
                RowBox[{"a", "*", 
                 RowBox[{
                  RowBox[{"(", 
                   RowBox[{"1", "+", 
-                   RowBox[{"x", "^", "2"}]}], ")"}], "^", "n"}]}]}], ",", 
+                   RowBox[{RowBox[{"f","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", "n"}]}]}], ",", 
               "x"}], "]"}], "^", "p"}], "/", 
            RowBox[{
             RowBox[{"(", 
@@ -3764,20 +3764,20 @@ Cell[BoxData[
           RowBox[{
            RowBox[{
             RowBox[{"ExpandToSum", "[", 
-             RowBox[{
-              RowBox[{"c", "+", 
-               RowBox[{"b", "*", 
-                RowBox[{
-                 RowBox[{"(", 
-                  RowBox[{"1", "+", 
-                   RowBox[{"x", "^", "2"}]}], ")"}], "^", 
+ RowBox[{
+ RowBox[{"c", "+", 
+ RowBox[{"b", "*", 
+ RowBox[{
+ RowBox[{"(", 
+                RowBox[{"1", "+", 
+                   RowBox[{RowBox[{"f","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
                  RowBox[{"(", 
                   RowBox[{"n", "/", "2"}], ")"}]}]}], "+", 
                RowBox[{"a", "*", 
                 RowBox[{
                  RowBox[{"(", 
                   RowBox[{"1", "+", 
-                   RowBox[{"x", "^", "2"}]}], ")"}], "^", "n"}]}]}], ",", 
+                   RowBox[{RowBox[{"f","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", "n"}]}]}], ",", 
               "x"}], "]"}], "^", "p"}], "/", 
            RowBox[{
             RowBox[{"(", 
@@ -6729,20 +6729,20 @@ Cell[BoxData[
            RowBox[{
             RowBox[{
              RowBox[{"ExpandToSum", "[", 
-              RowBox[{
-               RowBox[{"c", "+", 
-                RowBox[{"b", "*", 
-                 RowBox[{
-                  RowBox[{"(", 
+ RowBox[{
+ RowBox[{"c", "+", 
+ RowBox[{"b", "*", 
+ RowBox[{
+    RowBox[{"(", 
                    RowBox[{"1", "+", 
-                    RowBox[{"x", "^", "2"}]}], ")"}], "^", 
+                    RowBox[{RowBox[{"f","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
                   RowBox[{"(", 
                    RowBox[{"n", "/", "2"}], ")"}]}]}], "+", 
                 RowBox[{"a", "*", 
                  RowBox[{
                   RowBox[{"(", 
                    RowBox[{"1", "+", 
-                    RowBox[{"x", "^", "2"}]}], ")"}], "^", "n"}]}]}], ",", 
+                    RowBox[{RowBox[{"f","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", "n"}]}]}], ",", 
                "x"}], "]"}], "^", "p"}], "/", 
             RowBox[{
              RowBox[{"(", 
@@ -6867,20 +6867,20 @@ Cell[BoxData[
            RowBox[{
             RowBox[{
              RowBox[{"ExpandToSum", "[", 
-              RowBox[{
-               RowBox[{"c", "+", 
-                RowBox[{"b", "*", 
-                 RowBox[{
-                  RowBox[{"(", 
+ RowBox[{
+ RowBox[{"c", "+", 
+ RowBox[{"b", "*", 
+ RowBox[{
+    RowBox[{"(", 
                    RowBox[{"1", "+", 
-                    RowBox[{"x", "^", "2"}]}], ")"}], "^", 
+                    RowBox[{RowBox[{"f","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
                   RowBox[{"(", 
                    RowBox[{"n", "/", "2"}], ")"}]}]}], "+", 
                 RowBox[{"a", "*", 
                  RowBox[{
                   RowBox[{"(", 
                    RowBox[{"1", "+", 
-                    RowBox[{"x", "^", "2"}]}], ")"}], "^", "n"}]}]}], ",", 
+                    RowBox[{RowBox[{"f","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", "n"}]}]}], ",", 
                "x"}], "]"}], "^", "p"}], "/", 
             RowBox[{
              RowBox[{"(", 
@@ -7874,17 +7874,17 @@ Cell["Program code:", "Subsubsection",
 
 Cell[BoxData[
  RowBox[{
-  RowBox[{"Int", "[", 
-   RowBox[{
-    RowBox[{
-     RowBox[{
-      RowBox[{"tan", "[", 
-       RowBox[{"d_.", "+", 
-        RowBox[{"e_.", "*", "x_"}]}], "]"}], "^", "m_."}], "*", 
-     RowBox[{
-      RowBox[{"(", 
-       RowBox[{"a_", "+", 
-        RowBox[{"b_.", "*", 
+ RowBox[{"Int", "[", 
+ RowBox[{
+ RowBox[{
+ RowBox[{
+ RowBox[{"tan", "[", 
+ RowBox[{"d_.", "+", 
+ RowBox[{"e_.", "*", "x_"}]}], "]"}], "^", "m_."}], "*", 
+ RowBox[{
+ RowBox[{"(", 
+ RowBox[{"a_", "+", 
+   RowBox[{"b_.", "*", 
          RowBox[{
           RowBox[{"(", 
            RowBox[{"f_.", "*", 
@@ -7961,12 +7961,12 @@ Cell[BoxData[
        RowBox[{
        "a", ",", "b", ",", "c", ",", "d", ",", "e", ",", "f", ",", "n"}], 
        "}"}], ",", "x"}], "]"}], " ", "&&", " ", 
-    RowBox[{"IntegerQ", "[", 
-     RowBox[{
-      RowBox[{"(", 
-       RowBox[{"m", "-", "1"}], ")"}], "/", "2"}], "]"}], " ", "&&", " ", 
-    RowBox[{"IntegerQ", "[", 
-     RowBox[{"2", "*", "p"}], "]"}]}]}]}]], "Code",
+    RowBox[{"EqQ","[",RowBox[{"n2",",",RowBox[{"2","*","n"}]}],"]"}],"&&",RowBox[{"IntegerQ", "[", 
+ RowBox[{
+ RowBox[{"(", 
+ RowBox[{"m", "-", "1"}], ")"}], "/", "2"}], "]"}], " ", "&&", " ", 
+ RowBox[{"IntegerQ", "[", 
+ RowBox[{"2", "*", "p"}], "]"}]}]}]}]], "Code",
  CellChangeTimes->{{3.494097279728842*^9, 3.494097309778884*^9}, 
    3.496441834031397*^9, 3.496442095051762*^9, 3.496528791863739*^9, 
    3.496528888643874*^9, 3.497575939976901*^9, 3.4975761146971455`*^9, 
@@ -8003,17 +8003,17 @@ Cell[BoxData[
 
 Cell[BoxData[
  RowBox[{
-  RowBox[{"Int", "[", 
-   RowBox[{
-    RowBox[{
-     RowBox[{
-      RowBox[{"cot", "[", 
-       RowBox[{"d_.", "+", 
-        RowBox[{"e_.", "*", "x_"}]}], "]"}], "^", "m_."}], "*", 
-     RowBox[{
-      RowBox[{"(", 
-       RowBox[{"a_", "+", 
-        RowBox[{"b_.", "*", 
+ RowBox[{"Int", "[", 
+ RowBox[{
+ RowBox[{
+ RowBox[{
+ RowBox[{"cot", "[", 
+ RowBox[{"d_.", "+", 
+ RowBox[{"e_.", "*", "x_"}]}], "]"}], "^", "m_."}], "*", 
+ RowBox[{
+ RowBox[{"(", 
+ RowBox[{"a_", "+", 
+   RowBox[{"b_.", "*", 
          RowBox[{
           RowBox[{"(", 
            RowBox[{"f_.", "*", 
@@ -8091,12 +8091,12 @@ Cell[BoxData[
        RowBox[{
        "a", ",", "b", ",", "c", ",", "d", ",", "e", ",", "f", ",", "n"}], 
        "}"}], ",", "x"}], "]"}], " ", "&&", " ", 
-    RowBox[{"IntegerQ", "[", 
-     RowBox[{
-      RowBox[{"(", 
-       RowBox[{"m", "-", "1"}], ")"}], "/", "2"}], "]"}], " ", "&&", " ", 
-    RowBox[{"IntegerQ", "[", 
-     RowBox[{"2", "*", "p"}], "]"}]}]}]}]], "Code",
+    RowBox[{"EqQ","[",RowBox[{"n2",",",RowBox[{"2","*","n"}]}],"]"}],"&&",RowBox[{"IntegerQ", "[", 
+ RowBox[{
+ RowBox[{"(", 
+ RowBox[{"m", "-", "1"}], ")"}], "/", "2"}], "]"}], " ", "&&", " ", 
+ RowBox[{"IntegerQ", "[", 
+ RowBox[{"2", "*", "p"}], "]"}]}]}]}]], "Code",
  CellChangeTimes->{{3.494097279728842*^9, 3.494097309778884*^9}, 
    3.496441834031397*^9, 3.496442095051762*^9, 3.496528791863739*^9, 
    3.496528888643874*^9, 3.497575939976901*^9, 3.4975761146971455`*^9, 
@@ -9951,25 +9951,25 @@ Cell[BoxData[
            RowBox[{
             RowBox[{
              RowBox[{"ExpandToSum", "[", 
-              RowBox[{
-               RowBox[{
-                RowBox[{"c", "*", 
-                 RowBox[{"x", "^", 
-                  RowBox[{"(", 
-                   RowBox[{"2", "*", "n"}], ")"}]}]}], "+", 
-                RowBox[{"b", "*", 
-                 RowBox[{"x", "^", "n"}], "*", 
-                 RowBox[{
+ RowBox[{
+ RowBox[{
+ RowBox[{"c", "*", 
+ RowBox[{RowBox[{"(",RowBox[{"f","*","x"}],")"}],"^",
+ RowBox[{"(", 
+ RowBox[{"2", "*", "n"}], ")"}]}]}], "+", 
+ RowBox[{"b", "*", 
+ RowBox[{RowBox[{"(",RowBox[{"f","*","x"}],")"}],"^","n"}], "*", 
+ RowBox[{
                   RowBox[{"(", 
                    RowBox[{"1", "+", 
-                    RowBox[{"x", "^", "2"}]}], ")"}], "^", 
+                    RowBox[{RowBox[{"f","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
                   RowBox[{"(", 
                    RowBox[{"n", "/", "2"}], ")"}]}]}], "+", 
                 RowBox[{"a", "*", 
                  RowBox[{
                   RowBox[{"(", 
                    RowBox[{"1", "+", 
-                    RowBox[{"x", "^", "2"}]}], ")"}], "^", "n"}]}]}], ",", 
+                    RowBox[{RowBox[{"f","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", "n"}]}]}], ",", 
                "x"}], "]"}], "^", "p"}], "/", 
             RowBox[{
              RowBox[{"(", 
@@ -10095,25 +10095,25 @@ Cell[BoxData[
            RowBox[{
             RowBox[{
              RowBox[{"ExpandToSum", "[", 
-              RowBox[{
-               RowBox[{
-                RowBox[{"c", "*", 
-                 RowBox[{"x", "^", 
-                  RowBox[{"(", 
-                   RowBox[{"2", "*", "n"}], ")"}]}]}], "+", 
-                RowBox[{"b", "*", 
-                 RowBox[{"x", "^", "n"}], "*", 
-                 RowBox[{
+ RowBox[{
+ RowBox[{
+ RowBox[{"c", "*", 
+ RowBox[{RowBox[{"(",RowBox[{"f","*","x"}],")"}],"^",
+ RowBox[{"(", 
+ RowBox[{"2", "*", "n"}], ")"}]}]}], "+", 
+ RowBox[{"b", "*", 
+ RowBox[{RowBox[{"(",RowBox[{"f","*","x"}],")"}],"^","n"}], "*", 
+ RowBox[{
                   RowBox[{"(", 
                    RowBox[{"1", "+", 
-                    RowBox[{"x", "^", "2"}]}], ")"}], "^", 
+                    RowBox[{RowBox[{"f","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", 
                   RowBox[{"(", 
                    RowBox[{"n", "/", "2"}], ")"}]}]}], "+", 
                 RowBox[{"a", "*", 
                  RowBox[{
                   RowBox[{"(", 
                    RowBox[{"1", "+", 
-                    RowBox[{"x", "^", "2"}]}], ")"}], "^", "n"}]}]}], ",", 
+                    RowBox[{RowBox[{"f","^","2"}],"*",RowBox[{"x", "^", "2"}]}]}], ")"}], "^", "n"}]}]}], ",", 
                "x"}], "]"}], "^", "p"}], "/", 
             RowBox[{
              RowBox[{"(", 
@@ -11133,17 +11133,17 @@ Cell["Program code:", "Subsubsection",
 
 Cell[BoxData[
  RowBox[{
-  RowBox[{"Int", "[", 
-   RowBox[{
-    RowBox[{
-     RowBox[{
-      RowBox[{"cot", "[", 
-       RowBox[{"d_.", "+", 
-        RowBox[{"e_.", "*", "x_"}]}], "]"}], "^", "m_."}], "*", 
-     RowBox[{
-      RowBox[{"(", 
-       RowBox[{"a_", "+", 
-        RowBox[{"b_.", "*", 
+ RowBox[{"Int", "[", 
+ RowBox[{
+ RowBox[{
+ RowBox[{
+ RowBox[{"cot", "[", 
+ RowBox[{"d_.", "+", 
+ RowBox[{"e_.", "*", "x_"}]}], "]"}], "^", "m_."}], "*", 
+ RowBox[{
+ RowBox[{"(", 
+ RowBox[{"a_", "+", 
+   RowBox[{"b_.", "*", 
          RowBox[{
           RowBox[{"(", 
            RowBox[{"f_.", "*", 
@@ -11175,7 +11175,7 @@ Cell[BoxData[
       RowBox[{
        RowBox[{"g", "^", 
         RowBox[{"(", 
-         RowBox[{"m", "+", "1"}], ")"}]}], "/", "e"}], " ", "\[Star]", " ", 
+         RowBox[{"1", "-", "m"}], ")"}]}], "/", "e"}], " ", "\[Star]", " ", 
       RowBox[{"Subst", "[", 
        RowBox[{
         RowBox[{"Int", "[", 
@@ -11219,12 +11219,12 @@ Cell[BoxData[
        RowBox[{
        "a", ",", "b", ",", "c", ",", "d", ",", "e", ",", "f", ",", "n"}], 
        "}"}], ",", "x"}], "]"}], " ", "&&", " ", 
-    RowBox[{"IntegerQ", "[", 
-     RowBox[{
-      RowBox[{"(", 
-       RowBox[{"m", "-", "1"}], ")"}], "/", "2"}], "]"}], " ", "&&", " ", 
-    RowBox[{"IntegerQ", "[", 
-     RowBox[{"2", "*", "p"}], "]"}]}]}]}]], "Code",
+    RowBox[{"EqQ","[",RowBox[{"n2",",",RowBox[{"2","*","n"}]}],"]"}],"&&",RowBox[{"IntegerQ", "[", 
+ RowBox[{
+ RowBox[{"(", 
+ RowBox[{"m", "-", "1"}], ")"}], "/", "2"}], "]"}], " ", "&&", " ", 
+ RowBox[{"IntegerQ", "[", 
+ RowBox[{"2", "*", "p"}], "]"}]}]}]}]], "Code",
  CellChangeTimes->{{3.494097279728842*^9, 3.494097309778884*^9}, 
    3.496441834031397*^9, 3.496442095051762*^9, 3.496528791863739*^9, 
    3.496528888643874*^9, 3.497575939976901*^9, 3.4975761146971455`*^9, 
@@ -11262,17 +11262,17 @@ Cell[BoxData[
 
 Cell[BoxData[
  RowBox[{
-  RowBox[{"Int", "[", 
-   RowBox[{
-    RowBox[{
-     RowBox[{
-      RowBox[{"tan", "[", 
-       RowBox[{"d_.", "+", 
-        RowBox[{"e_.", "*", "x_"}]}], "]"}], "^", "m_."}], "*", 
-     RowBox[{
-      RowBox[{"(", 
-       RowBox[{"a_", "+", 
-        RowBox[{"b_.", "*", 
+ RowBox[{"Int", "[", 
+ RowBox[{
+ RowBox[{
+ RowBox[{
+ RowBox[{"tan", "[", 
+ RowBox[{"d_.", "+", 
+ RowBox[{"e_.", "*", "x_"}]}], "]"}], "^", "m_."}], "*", 
+ RowBox[{
+ RowBox[{"(", 
+ RowBox[{"a_", "+", 
+   RowBox[{"b_.", "*", 
          RowBox[{
           RowBox[{"(", 
            RowBox[{"f_.", "*", 
@@ -11305,7 +11305,7 @@ Cell[BoxData[
        RowBox[{"-", 
         RowBox[{"g", "^", 
          RowBox[{"(", 
-          RowBox[{"m", "+", "1"}], ")"}]}]}], "/", "e"}], " ", "\[Star]", " ", 
+          RowBox[{"1", "-", "m"}], ")"}]}]}], "/", "e"}], " ", "\[Star]", " ", 
       RowBox[{"Subst", "[", 
        RowBox[{
         RowBox[{"Int", "[", 
@@ -11349,12 +11349,12 @@ Cell[BoxData[
        RowBox[{
        "a", ",", "b", ",", "c", ",", "d", ",", "e", ",", "f", ",", "n"}], 
        "}"}], ",", "x"}], "]"}], " ", "&&", " ", 
-    RowBox[{"IntegerQ", "[", 
-     RowBox[{
-      RowBox[{"(", 
-       RowBox[{"m", "-", "1"}], ")"}], "/", "2"}], "]"}], " ", "&&", " ", 
-    RowBox[{"IntegerQ", "[", 
-     RowBox[{"2", "*", "p"}], "]"}]}]}]}]], "Code",
+    RowBox[{"EqQ","[",RowBox[{"n2",",",RowBox[{"2","*","n"}]}],"]"}],"&&",RowBox[{"IntegerQ", "[", 
+ RowBox[{
+ RowBox[{"(", 
+ RowBox[{"m", "-", "1"}], ")"}], "/", "2"}], "]"}], " ", "&&", " ", 
+ RowBox[{"IntegerQ", "[", 
+ RowBox[{"2", "*", "p"}], "]"}]}]}]}]], "Code",
  CellChangeTimes->{{3.494097279728842*^9, 3.494097309778884*^9}, 
    3.496441834031397*^9, 3.496442095051762*^9, 3.496528791863739*^9, 
    3.496528888643874*^9, 3.497575939976901*^9, 3.4975761146971455`*^9, 

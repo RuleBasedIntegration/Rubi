@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       145,          7]
-NotebookDataLength[    669314,      15090]
-NotebookOptionsPosition[    654348,      14709]
-NotebookOutlinePosition[    656079,      14763]
-CellTagsIndexPosition[    656036,      14760]
+NotebookDataLength[    669510,      15090]
+NotebookOptionsPosition[    654544,      14709]
+NotebookOutlinePosition[    656275,      14763]
+CellTagsIndexPosition[    656232,      14760]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -8913,7 +8913,7 @@ Cell[BoxData[
      RowBox[{"IntegerQ", "[", "p", "]"}], "]"}], " ", "&&", " ", 
     RowBox[{"EqQ", "[", 
      RowBox[{
-      RowBox[{"m", "+", "p", "+", "1"}], ",", "0"}], "]"}]}]}]}]], "Code",
+      RowBox[{"m", "+", "p", "-", "1"}], ",", "0"}], "]"}], " ", "&&", " ", RowBox[{"NeQ", "[", RowBox[{RowBox[{"n", "+", "p", "+", "1"}], ",", "0"}], "]"}]}]}]}]], "Code",
  CellChangeTimes->{{3.494097279728842*^9, 3.494097309778884*^9}, 
    3.496441834031397*^9, 3.496442095051762*^9, 3.496528791863739*^9, 
    3.496528888643874*^9, 3.497575939976901*^9, 3.4975761146971455`*^9, 
@@ -9008,7 +9008,7 @@ Cell[BoxData[
      RowBox[{"IntegerQ", "[", "p", "]"}], "]"}], " ", "&&", " ", 
     RowBox[{"EqQ", "[", 
      RowBox[{
-      RowBox[{"m", "+", "p", "+", "1"}], ",", "0"}], "]"}]}]}]}]], "Code",
+      RowBox[{"m", "+", "p", "-", "1"}], ",", "0"}], "]"}], " ", "&&", " ", RowBox[{"NeQ", "[", RowBox[{RowBox[{"n", "+", "p", "+", "1"}], ",", "0"}], "]"}]}]}]}]], "Code",
  CellChangeTimes->{{3.494097279728842*^9, 3.494097309778884*^9}, 
    3.496441834031397*^9, 3.496442095051762*^9, 3.496528791863739*^9, 
    3.496528888643874*^9, 3.497575939976901*^9, 3.4975761146971455`*^9, 

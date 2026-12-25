@@ -377,7 +377,7 @@ FreeQ[{a,b,c,d},x] && NeQ[b*c-a*d,0] && GtQ[p,0] && IntBinomialQ[a,b,c,d,1,1,2,p
 
 (* ::Code:: *)
 Int[x_*(a_+b_.*x_^2)^p_/(c_+d_.*x_^2),x_Symbol] :=
-  b/(b*c-a*d) \[Star] Int[x*(a+b*x^2)^(p-1),x] - d/(b*c-a*d) \[Star] Int[x*(a+b*x^2)^(p+1)/(c+d*x^2),x] /;
+  b/(b*c-a*d) \[Star] Int[x*(a+b*x^2)^p,x] - d/(b*c-a*d) \[Star] Int[x*(a+b*x^2)^(p+1)/(c+d*x^2),x] /;
 FreeQ[{a,b,c,d},x] && NeQ[b*c-a*d,0] && LtQ[p,-1] && IntBinomialQ[a,b,c,d,1,1,2,p,-1,x]
 
 

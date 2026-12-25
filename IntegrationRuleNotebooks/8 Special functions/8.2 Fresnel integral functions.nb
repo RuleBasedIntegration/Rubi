@@ -4213,11 +4213,11 @@ Cell[BoxData[
        RowBox[{"b_.", "*", "x_"}], "]"}], "^", "n_."}]}], ",", "x_Symbol"}], 
    "]"}], " ", ":=", "\n", "  ", 
   RowBox[{
-   RowBox[{"Pi", "*", 
-    RowBox[{"b", "/", 
-     RowBox[{"(", 
-      RowBox[{"2", "*", "d"}], ")"}]}], "*", 
-    RowBox[{"Subst", "[", 
+   RowBox[{RowBox[{
+    "1", "/", 
+      
+      "b"}], "*", 
+                                                      RowBox[{"Subst", "[", 
      RowBox[{
       RowBox[{"Int", "[", 
        RowBox[{
@@ -10972,11 +10972,11 @@ Cell[BoxData[
     RowBox[{"1", "/", "n"}], "*", 
     RowBox[{"Subst", "[", 
      RowBox[{
-      RowBox[{"F", "[", 
-       RowBox[{"d", "*", 
-        RowBox[{"(", 
-         RowBox[{"a", "+", 
-          RowBox[{"b", "*", "x"}]}], ")"}]}], "]"}], ",", "x", ",", 
+      RowBox[{"Int",
+"[",RowBox[{RowBox[{"F","[",
+RowBox[{"d","*",RowBox[{"(",RowBox[{"a",
+"+",RowBox[{"b","*","x"}]}],
+")"}]}],"]"}], ",", "x"}], "]"}], ",", "x", ",", 
       RowBox[{"Log", "[", 
        RowBox[{"c", "*", 
         RowBox[{"x", "^", "n"}]}], "]"}]}], "]"}]}], " ", "/;", "\n", 

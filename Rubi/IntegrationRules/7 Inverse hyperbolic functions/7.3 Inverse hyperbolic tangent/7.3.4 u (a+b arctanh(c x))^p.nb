@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       145,          7]
-NotebookDataLength[   2457236,      51473]
-NotebookOptionsPosition[   2405753,      50303]
-NotebookOutlinePosition[   2407438,      50356]
-CellTagsIndexPosition[   2407395,      50353]
+NotebookDataLength[   2457217,      51469]
+NotebookOptionsPosition[   2405734,      50299]
+NotebookOutlinePosition[   2407419,      50352]
+CellTagsIndexPosition[   2407376,      50349]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -17817,9 +17817,9 @@ Cell[BoxData[
     RowBox[{"FreeQ", "[", 
      RowBox[{
       RowBox[{"{", 
-       RowBox[{"a", ",", "b", ",", "c", ",", "d", ",", "e"}], "}"}], ",", 
-      "x"}], "]"}], " ", "&&", " ", 
-    RowBox[{"EqQ", "[", 
+       RowBox[{"a", ",", "b", ",", "c", ",", "d", ",", "e",",","p"}], "}"}], ",", 
+ "x"}], "]"}], " ", "&&", " ", 
+ RowBox[{"EqQ", "[", 
      RowBox[{
       RowBox[{
        RowBox[{
@@ -17880,7 +17880,7 @@ Cell[BoxData[
   RowBox[{
    RowBox[{
     RowBox[{
-     RowBox[{"-", "x"}], "*", 
+     "x", "*", 
      RowBox[{
       RowBox[{
        RowBox[{"(", 
@@ -17916,9 +17916,9 @@ Cell[BoxData[
     RowBox[{"FreeQ", "[", 
      RowBox[{
       RowBox[{"{", 
-       RowBox[{"a", ",", "b", ",", "c", ",", "d", ",", "e"}], "}"}], ",", 
-      "x"}], "]"}], " ", "&&", " ", 
-    RowBox[{"EqQ", "[", 
+       RowBox[{"a", ",", "b", ",", "c", ",", "d", ",", "e",",","p"}], "}"}], ",", 
+ "x"}], "]"}], " ", "&&", " ", 
+ RowBox[{"EqQ", "[", 
      RowBox[{
       RowBox[{
        RowBox[{
@@ -24594,15 +24594,11 @@ Cell[BoxData[
           RowBox[{"ArcTanh", "[", 
            RowBox[{"c", "*", "x"}], "]"}]}]}], ")"}], "^", "p"}], "/", 
       RowBox[{"(", 
-       RowBox[{"d", "*", 
-        RowBox[{"(", 
-         RowBox[{"m", "+", "1"}], ")"}]}], ")"}]}]}], " ", "-", " ", "\n", 
+       RowBox[{"d","*","f","*",RowBox[{"(",RowBox[{"m","+","1"}],")"}]}], ")"}]}]}], " ", "-", " ", "\n", 
     "  ", 
     RowBox[{
      RowBox[{"b", "*", "c", "*", 
-      RowBox[{"p", "/", 
-       RowBox[{"(", 
-        RowBox[{"m", "+", "1"}], ")"}]}]}], " ", "\[Star]", " ", 
+      RowBox[{"p","/",RowBox[{"(",RowBox[{"f","*",RowBox[{"(",RowBox[{"m","+","1"}],")"}]}],")"}]}]}], " ", "\[Star]", " ", 
      RowBox[{"Int", "[", 
       RowBox[{
        RowBox[{

@@ -4041,7 +4041,7 @@ Cell[BoxData[
     RowBox[{
      RowBox[{
       RowBox[{"(", 
-       RowBox[{"d_.", "+", 
+       RowBox[{"d_",  "+", 
         RowBox[{"e_.", "*", "x_"}]}], ")"}], "^", "m_."}], "*", "Pq_", "*", 
      RowBox[{
       RowBox[{"(", 

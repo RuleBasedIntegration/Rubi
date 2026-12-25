@@ -14546,7 +14546,7 @@ Cell[BoxData[
      RowBox[{
       RowBox[{"(", 
        RowBox[{"c_.", "*", 
-        RowBox[{"sin", "[", 
+        RowBox[{"cos", "[", 
          RowBox[{"e_.", "+", 
           RowBox[{"f_.", "*", "x_"}]}], "]"}]}], ")"}], "^", "m_"}], "*", 
      RowBox[{
@@ -20971,9 +20971,9 @@ Cell["Program code:", "Subsubsection",
 
 Cell[BoxData[
  RowBox[{
-  RowBox[{"Int", "[", 
-   RowBox[{
-    RowBox[{"1", "/", 
+ RowBox[{"Int", "[", 
+ RowBox[{
+  RowBox[{"1", "/", 
      RowBox[{"(", 
       RowBox[{"a_", "+", 
        RowBox[{"b_.", "*", 
@@ -21026,8 +21026,8 @@ Cell[BoxData[
       RowBox[{"{", 
        RowBox[{"a", ",", "b", ",", "e", ",", "f"}], "}"}], ",", "x"}], "]"}], 
     " ", "&&", " ", 
-    RowBox[{"IntegerQ", "[", 
-     RowBox[{"n", "/", "2"}], "]"}]}]}]}]], "Code",
+    RowBox[{"IGtQ",
+"[",RowBox[{RowBox[{"n","/","2"}],",","0"}], "]"}]}]}]}]], "Code",
  CellChangeTimes->{{3.567539068295187*^9, 3.5675390756251974`*^9}, {
    3.5675403207869406`*^9, 3.567540373327014*^9}, {3.5675405206772203`*^9, 
    3.567540528507231*^9}, 3.5675405863173122`*^9, 3.5675407761175776`*^9, {
@@ -30296,9 +30296,9 @@ Cell[BoxData[
      "\n", "  ", 
      RowBox[{
       RowBox[{
-       RowBox[{"ff", "^", 
-        RowBox[{"(", 
-         RowBox[{"m", "+", "1"}], ")"}]}], "/", "f"}], " ", "\[Star]", " ", 
+       "ff"                                                                    
+
+, "/", "f"}], " ", "\[Star]", " ", 
       RowBox[{"Subst", "[", 
        RowBox[{
         RowBox[{"Int", "[", 
@@ -30306,7 +30306,7 @@ Cell[BoxData[
           RowBox[{
            RowBox[{
             RowBox[{"(", 
-             RowBox[{"d", "*", "x"}], ")"}], "^", "m"}], "*", 
+             RowBox[{"d", "*", "ff", "*", "x"}], ")"}], "^", "m"}], "*", 
            RowBox[{
             RowBox[{
              RowBox[{"(", 

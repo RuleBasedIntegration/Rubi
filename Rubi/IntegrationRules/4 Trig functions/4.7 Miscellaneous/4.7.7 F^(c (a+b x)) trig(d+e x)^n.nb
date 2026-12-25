@@ -4160,9 +4160,9 @@ Cell[BoxData[
         RowBox[{"(", 
          RowBox[{"n", "-", "1"}], ")"}], "*", 
         RowBox[{"(", 
-         RowBox[{"n", "-", "2"}], ")"}]}], ")"}]}]}], " ", "+", " ", "\n", 
-    "  ", 
-    RowBox[{
+         RowBox[{"n", "-", "2"}], ")"}]}], ")"}]}]}],
+"-",
+                                RowBox[{
      RowBox[{"F", "^", 
       RowBox[{"(", 
        RowBox[{"c", "*", 

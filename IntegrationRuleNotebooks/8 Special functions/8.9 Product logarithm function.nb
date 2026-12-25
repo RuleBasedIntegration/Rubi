@@ -3867,7 +3867,7 @@ Cell[BoxData[
     "]"}], " ", ":=", "\n", "  ", 
   RowBox[{
    RowBox[{
-    RowBox[{"d", "*", "x"}], " ", "-", " ", 
+    RowBox[{"x", "/", "d"}], " ", "-", " ", 
     RowBox[{"Int", "[", 
      RowBox[{
       RowBox[{"1", "/", 
