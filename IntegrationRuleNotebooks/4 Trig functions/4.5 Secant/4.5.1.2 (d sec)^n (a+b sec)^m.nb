@@ -22500,7 +22500,7 @@ Cell[BoxData[
       RowBox[{
        RowBox[{"a", "^", 
         RowBox[{"(", 
-         RowBox[{"n", "-", "1"}], ")"}]}], "*", "f", "*", 
+         RowBox[{"n", "-", "2"}], ")"}]}], "*", "f", "*", 
        RowBox[{"Sqrt", "[", 
         RowBox[{"a", "+", 
          RowBox[{"b", "*", 
