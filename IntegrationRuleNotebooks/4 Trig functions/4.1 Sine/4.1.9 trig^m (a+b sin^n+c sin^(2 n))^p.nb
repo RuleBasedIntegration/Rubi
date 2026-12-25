@@ -11159,7 +11159,7 @@ Cell[BoxData[
       RowBox[{
        RowBox[{"g", "^", 
         RowBox[{"(", 
-         RowBox[{"m", "+", "1"}], ")"}]}], "/", "e"}], "*", 
+         RowBox[{"1", "-", "m"}], ")"}]}], "/", "e"}], "*", 
       RowBox[{"Subst", "[", 
        RowBox[{
         RowBox[{"Int", "[", 
@@ -11289,7 +11289,7 @@ Cell[BoxData[
        RowBox[{"-", 
         RowBox[{"g", "^", 
          RowBox[{"(", 
-          RowBox[{"m", "+", "1"}], ")"}]}]}], "/", "e"}], "*", 
+          RowBox[{"1", "-", "m"}], ")"}]}]}], "/", "e"}], "*", 
       RowBox[{"Subst", "[", 
        RowBox[{
         RowBox[{"Int", "[", 
